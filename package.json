@@ -1,0 +1,27 @@
+{
+  "name": "meep3-bistro",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Amazon Lumberyard Bistro (exterior, night) as a Meep engine showcase: the scene as one MTF package with block-compressed textures, and its 129 local lights with cached, fixed-resolution shadows",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit",
+    "bake": "node --max-old-space-size=16000 tools/bake/bake.ts",
+    "shot": "node tools/shot.ts"
+  },
+  "dependencies": {
+    "@woosh/meep-engine": "3.93.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@woosh/gltf2mtf": "^0.7.0",
+    "typescript": "~5.9.3",
+    "vite": "^8.3.0"
+  }
+}

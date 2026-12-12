@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+
+# Tool output: analysis, screenshots.
+build/
+
+.claude/settings.local.json
+.claude/worktrees/
+.idea/

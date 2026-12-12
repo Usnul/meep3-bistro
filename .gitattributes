@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.jpg binary
+*.webp binary
+*.avif binary
+*.glb binary
+*.bin binary
+*.vgeo binary
+*.mtf binary
+*.mtt binary
+*.svlm binary
+*.hdr binary
